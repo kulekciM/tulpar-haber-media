@@ -733,5 +733,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261228_2001_aa_36ac89e3_post4x5.png",
     "post_sha": "d826f65631d62f0bdb79f18e962930d1a7a607aa",
     "prepared_at": "2026-12-28T20:01:44.293574"
+  },
+  {
+    "uid": "1d0695537c5a7a0392597fd1",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/gundem/hakkaride-etkili-olan-kar-nedeniyle-egitime-bir-gun-ara-verildi/4174001",
+    "title": "Hakkari'de etkili olan kar nedeniyle eğitime bir gün ara verildi",
+    "summary": "Hakkari'de etkili olan kar yağışı nedeniyle kent merkezi ve Yüksekova ilçesindeki okullarda eğitime bir gün ara verildi.",
+    "date": "28.12.2026",
+    "story_filename": "20261228_2001_aa_1d069553_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261228_2001_aa_1d069553_agency.png",
+    "story_sha": "9af4470795ce6870a6ec85a26b96c5cc1c214312",
+    "post_filename": "20261228_2001_aa_1d069553_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261228_2001_aa_1d069553_post4x5.png",
+    "post_sha": "88ca95377f757c96b205cf0c1c9002c135bf74a0",
+    "prepared_at": "2026-12-28T20:01:50.529745"
   }
 ]
