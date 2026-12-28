@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "uid": "30aa48e7ee3d84cf8332aedd",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/gundem/esenyurtta-kentsel-donusume-giren-bina-d-100-kara-yoluna-dogru-yikildi/4173567",
+    "title": "Esenyurt'ta kentsel dönüşüme giren bina D-100 kara yoluna doğru yıkıldı",
+    "summary": "Esenyurt'ta, kentsel dönüşüm kapsamında kontrollü yıkım çalışması yapılan bina, D-100 kara yoluna doğru yıkıldı.",
+    "date": "28.12.2026",
+    "story_filename": "20261228_1255_aa_30aa48e7_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261228_1255_aa_30aa48e7_agency.png",
+    "story_sha": "98d6d67577b5927770448d58d413dd6d3c96ee62",
+    "post_filename": "20261228_1255_aa_30aa48e7_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261228_1255_aa_30aa48e7_post4x5.png",
+    "post_sha": "b09564bfb5f739ca8b2c1b4769f1c53632e36d1d",
+    "prepared_at": "2026-12-28T12:55:04.396030"
+  }
+]
