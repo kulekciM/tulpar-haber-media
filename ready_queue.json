@@ -253,5 +253,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261228_1256_dha_47d0a537_post4x5.png",
     "post_sha": "81626e65e8f10dc99ca03e9f44cfbaff61ca41ec",
     "prepared_at": "2026-12-28T12:56:30.860685"
+  },
+  {
+    "uid": "766b5e42dfd9b8a897b3ce40",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/gundem/ak-parti-myk-toplandi/4173570",
+    "title": "AK Parti MYK toplandı",
+    "summary": "AK Parti Merkez Yürütme Kurulu (MYK), Cumhurbaşkanı ve AK Parti Genel Başkanı Recep Tayyip Erdoğan'ın başkanlığında toplandı.",
+    "date": "28.12.2026",
+    "story_filename": "20261228_1301_aa_766b5e42_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261228_1301_aa_766b5e42_agency.png",
+    "story_sha": "9896ed97f993c463dbafe555047b4f5bc74d9a6e",
+    "post_filename": "20261228_1301_aa_766b5e42_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261228_1301_aa_766b5e42_post4x5.png",
+    "post_sha": "e4d3feaa1515c2274e35251b6bd0f415e639cbf7",
+    "prepared_at": "2026-12-28T13:01:43.548124"
   }
 ]
