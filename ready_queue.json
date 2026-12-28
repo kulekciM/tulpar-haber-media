@@ -118,5 +118,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261228_0753_aa_c66ecb3c_post4x5.png",
     "post_sha": "305709e7f00fd18946b6275db986a5cf536c30f6",
     "prepared_at": "2026-12-28T07:53:52.818104"
+  },
+  {
+    "uid": "891ff61dca5bc7cd76b483f9",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/dunya/singapurda-nvidia-ciplerinin-aktarilmasinda-rol-oynadigi-iddiasiyla-megaspeede-suclama-yoneltildi/4172909",
+    "title": "Singapur'da, Nvidia çiplerinin aktarılmasında rol oynadığı iddiasıyla Megaspeed'e suçlama yöneltildi",
+    "summary": "Singapur'da, Nvidia'nın yapay zeka çiplerini içeren yüksek değerli sunucuların usulsüz satın alınması ve başka şirketlere aktarılması iddiasıyla bulut bilişim şirketi Megaspeed'e suçlama yöneltildi.",
+    "date": "28.12.2026",
+    "story_filename": "20261228_0753_aa_891ff61d_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261228_0753_aa_891ff61d_agency.png",
+    "story_sha": "826eab4ab28d0175a35ada69504bd68144505eef",
+    "post_filename": "20261228_0753_aa_891ff61d_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261228_0753_aa_891ff61d_post4x5.png",
+    "post_sha": "044f6037d977a4301c2c97aee6560196f7c6cc7a",
+    "prepared_at": "2026-12-28T07:53:57.809775"
   }
 ]
