@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "uid": "7ac2c6627f2b04cb95430030",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/dunya/filistinden-yeni-israil-hukumetine-saldiri-politikalarini-surdurme-tepkisi/4173669",
+    "title": "Filistin'den yeni İsrail hükümetine \"saldırı politikalarını sürdürme\" tepkisi",
+    "summary": "Filistin Devlet Başkanlığı, mevcut İsrail hükümetinin, \"önceki hükümetin yaklaşımını değiştirme\" yönündeki açıklamalarının aksine gerilimi tırmandırma ve saldırı politikalarını sürdürdüğünü belirtti.",
+    "date": "28.12.2026",
+    "story_filename": "20261228_1402_aa_7ac2c662_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261228_1402_aa_7ac2c662_agency.png",
+    "story_sha": "b5653e885ffb86f3e6c4d769cd4e981b02a0da35",
+    "post_filename": "20261228_1402_aa_7ac2c662_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261228_1402_aa_7ac2c662_post4x5.png",
+    "post_sha": "c02526741514c034f6fc4476794166e4c530bfd3",
+    "prepared_at": "2026-12-28T14:02:12.778742"
+  }
+]
