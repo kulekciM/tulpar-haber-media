@@ -208,5 +208,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261228_1601_aa_e11d3ae2_post4x5.png",
     "post_sha": "f88c2772475d1db4c5ee6c15fd85fc16b987c633",
     "prepared_at": "2026-12-28T16:01:54.855476"
+  },
+  {
+    "uid": "55a8f59d990e7bf94fddf6c4",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4173800",
+    "title": "Borsa günü düşüşle tamamladı",
+    "summary": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,27 değer kaybederek 11.043,34 puandan tamamladı.",
+    "date": "28.12.2026",
+    "story_filename": "20261228_1601_aa_55a8f59d_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261228_1601_aa_55a8f59d_agency.png",
+    "story_sha": "1673792981badec89e74330d16d451b4ae84e14e",
+    "post_filename": "20261228_1601_aa_55a8f59d_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261228_1601_aa_55a8f59d_post4x5.png",
+    "post_sha": "34be800faab02b3fd48a94a434ac3dc197384712",
+    "prepared_at": "2026-12-28T16:01:59.883731"
   }
 ]
