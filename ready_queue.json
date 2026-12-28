@@ -853,5 +853,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261228_2101_aa_833d9879_post4x5.png",
     "post_sha": "f8dc31c3566177e54f4a6c3a8492f684c38ff3ed",
     "prepared_at": "2026-12-28T21:01:58.124592"
+  },
+  {
+    "uid": "e60152ec8fca5a9a6b585ee9",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/dunya/belcikada-fransizca-konusan-toplulugun-hukumeti-siber-saldiriya-ugradi/4174042",
+    "title": "Belçika'da Fransızca konuşan topluluğun hükümeti siber saldırıya uğradı",
+    "summary": "Son haftalarda siber saldırıların arttığı Belçika'da, Fransızca konuşan topluluğun hükümeti Valonya Brüksel Federasyonu'nun da saldırıya uğradığı ve bazı hizmetlerde aksama yaşandığı bildirildi.",
+    "date": "28.12.2026",
+    "story_filename": "20261228_2101_aa_e60152ec_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261228_2101_aa_e60152ec_agency.png",
+    "story_sha": "e00fa88e0f881d453e2366044fca03bd6d9b13a6",
+    "post_filename": "20261228_2101_aa_e60152ec_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261228_2101_aa_e60152ec_post4x5.png",
+    "post_sha": "e7d00dad20c7f96cf5f4b6d1d931180abe52cde9",
+    "prepared_at": "2026-12-28T21:02:03.840431"
   }
 ]
