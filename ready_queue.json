@@ -763,5 +763,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261228_2001_aa_2fc849f6_post4x5.png",
     "post_sha": "8669a4596170ead402f0cdeb439330b6e1b295e3",
     "prepared_at": "2026-12-28T20:01:56.445617"
+  },
+  {
+    "uid": "c019b8459ffe454d1ff69dc1",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/dunya/abdnin-saldirisinin-ardindan-kubalilar-yasadiklarini-anlatti/4173984",
+    "title": "ABD'nin saldırısının ardından Kübalılar yaşadıklarını anlattı",
+    "summary": "ABD'nin Küba'nın başkenti Havana'ya düzenlediği hava saldırısının ardından yıkımın boyutları ortaya çıkarken, Kübalılar yaşadıklarını dile getirdi.",
+    "date": "28.12.2026",
+    "story_filename": "20261228_2001_aa_c019b845_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261228_2001_aa_c019b845_agency.png",
+    "story_sha": "a8bfc841da7b037074d844aa2e0c5ee9349cbf38",
+    "post_filename": "20261228_2001_aa_c019b845_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261228_2001_aa_c019b845_post4x5.png",
+    "post_sha": "617e721cabc004f766f844eef47b467cd22b1eed",
+    "prepared_at": "2026-12-28T20:02:01.701879"
   }
 ]
