@@ -133,5 +133,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261228_0753_aa_891ff61d_post4x5.png",
     "post_sha": "044f6037d977a4301c2c97aee6560196f7c6cc7a",
     "prepared_at": "2026-12-28T07:53:57.809775"
+  },
+  {
+    "uid": "db9a1028da1574bacd297e4a",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gune-dususle-basladi/4172908",
+    "title": "Borsa güne düşüşle başladı",
+    "summary": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 0,08 düşüşle 11.064,72 puandan başladı.",
+    "date": "28.12.2026",
+    "story_filename": "20261228_0753_aa_db9a1028_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261228_0753_aa_db9a1028_agency.png",
+    "story_sha": "a5d5e3f7a39b731e54e3b776fe6dccf0348cdef4",
+    "post_filename": "20261228_0753_aa_db9a1028_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261228_0753_aa_db9a1028_post4x5.png",
+    "post_sha": "3e8a1b03974d4879dd00af30f5d4883920e1d81d",
+    "prepared_at": "2026-12-28T07:54:03.604895"
   }
 ]
