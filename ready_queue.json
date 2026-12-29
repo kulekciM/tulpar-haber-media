@@ -103,5 +103,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261230_0101_aa_60caa647_post4x5.png",
     "post_sha": "c7db1fdf6a26d6062a16015394b9a271c82cafe3",
     "prepared_at": "2026-12-30T01:01:50.752733+03:00"
+  },
+  {
+    "uid": "533afc12f49afafb0229bc22",
+    "source": "DHA",
+    "url": "https://www.dha.com.tr/gundem/batmanda-silahli-saldirida-oldu-3009274",
+    "title": "Batman’da silahlı saldırıda öldü",
+    "summary": "Batman'da uğradığı silahlı saldırıda yaralanan Bedirhan Özkoç (21), kaldırıldığı hastanede hayatını kaybetti. Olay, akşam saatlerinde Kültür Mahallesi ’nde meydana geldi.",
+    "date": "30.12.2026",
+    "story_filename": "20261230_0101_dha_533afc12_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261230_0101_dha_533afc12_agency.png",
+    "story_sha": "feb049a5b770073131635812642d576e37bbc354",
+    "post_filename": "20261230_0101_dha_533afc12_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261230_0101_dha_533afc12_post4x5.png",
+    "post_sha": "b7d9450e69b1f513cd3816ed02b83233f84b4962",
+    "prepared_at": "2026-12-30T01:01:56.819047+03:00"
   }
 ]
