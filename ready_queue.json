@@ -718,5 +718,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_1902_aa_dfc5f4cb_post4x5.png",
     "post_sha": "a0717ccf2589b0d9a58440665bea7d80440e8a2b",
     "prepared_at": "2026-12-29T19:02:06.517661+03:00"
+  },
+  {
+    "uid": "9cf73e94345351f125986a23",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/bilim-teknoloji/google-gemini-modellerine-ait-kodlarin-siber-saldirida-ele-gecirildigini-bildirdi/4174888",
+    "title": "Google, Gemini modellerine ait kodların siber saldırıda ele geçirildiğini bildirdi",
+    "summary": "Google, Gemini yapay zeka modellerinin barındırıldığı bağımsız bir bulut test ortamına düzenlenen siber saldırıda, iki modelin kodlarının kopyalarının ele geçirildiğini açıkladı.",
+    "date": "29.12.2026",
+    "story_filename": "20261229_1902_aa_9cf73e94_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_1902_aa_9cf73e94_agency.png",
+    "story_sha": "ed48e389df3070b892049a684b5b91987039ccdf",
+    "post_filename": "20261229_1902_aa_9cf73e94_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_1902_aa_9cf73e94_post4x5.png",
+    "post_sha": "2c85eb98cc8756e91c3e5e3acda19a1c7998867a",
+    "prepared_at": "2026-12-29T19:02:13.479440+03:00"
   }
 ]
