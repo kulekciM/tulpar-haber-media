@@ -898,5 +898,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_0708_aa_1c1aaa71_post4x5.png",
     "post_sha": "33c623ea7bec4fe5087bb728e154101512c8dbcd",
     "prepared_at": "2026-12-29T07:08:57.214507"
+  },
+  {
+    "uid": "96f53827687abc09bd1f4152",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/dunya/israil-askerlerinin-gazzede-actigi-ates-sonucu-yaralanan-filistinli-kiz-cocugu-hayatini-kaybetti/4174161",
+    "title": "İsrail askerlerinin ateşiyle yaralanan kız çocuğu hayatını kaybetti",
+    "summary": "İsrail ordusunun Gazze Şeridi'nde yaptığı saldırıda yaralanan Filistinli kız çocuğu hayatını kaybetti. Saldırılar ateşkese rağmen sürdü. Çocuk yaralandıktan sonra yaşamını yitirdi.",
+    "date": "29.12.2026",
+    "story_filename": "20261229_0709_aa_96f53827_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_0709_aa_96f53827_agency.png",
+    "story_sha": "ed23ff57b6ec1d03dd41efa2ef434fc7e285c0e5",
+    "post_filename": "20261229_0709_aa_96f53827_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_0709_aa_96f53827_post4x5.png",
+    "post_sha": "6b3f9bce2ed42989af18eb36a703f707c95783bc",
+    "prepared_at": "2026-12-29T07:09:49.014301"
   }
 ]
