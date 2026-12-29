@@ -823,5 +823,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_0705_aa_eae8dd23_post4x5.png",
     "post_sha": "a22ffb71ee3c09e5f6b7aec2fada0cac87368334",
     "prepared_at": "2026-12-29T07:05:17.836157"
+  },
+  {
+    "uid": "7482b1dd29895d8b91f88b0c",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/dunya/iran-hurmuz-bogazinda-deniz-mayinlarina-carpan-3-petrol-tankerinde-patlama-meydana-geldi/4174179",
+    "title": "Istanbul yok, Hürmüz Boğazı'nda 3 petrol tankeri patladı",
+    "summary": "Hürmüz Boğazı'nda deniz mayınlarına çarpan üç petrol tankeri patladı. İran Devrim Muhafızları Ordusu, olayın gerçekleştiğini bildirdi. Tankerlerdeki patlamalar, deniz ortamında çarpınca yayıldı.",
+    "date": "29.12.2026",
+    "story_filename": "20261229_0705_aa_7482b1dd_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_0705_aa_7482b1dd_agency.png",
+    "story_sha": "a5e804efa7d61dd38890ed9dd21d523e3535f568",
+    "post_filename": "20261229_0705_aa_7482b1dd_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_0705_aa_7482b1dd_post4x5.png",
+    "post_sha": "352ec8970afb39a9927cc3955368d94676469e04",
+    "prepared_at": "2026-12-29T07:05:56.573217"
   }
 ]
