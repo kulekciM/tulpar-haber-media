@@ -793,5 +793,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_1801_dha_080a1479_post4x5.png",
     "post_sha": "879eb146377b52e6ff10486c7aa93279044e4350",
     "prepared_at": "2026-12-29T18:01:48.500415+03:00"
+  },
+  {
+    "uid": "3660858665a7ae8af8fb9f5a",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/ekonomi/singapurda-piyango-sirketine-yonelik-siber-saldirida-494-bin-musterinin-verileri-ele-gecirildi/4174855",
+    "title": "Singapur'da piyango şirketine yönelik siber saldırıda 494 bin müşterinin verileri ele geçirildi",
+    "summary": "Singapur'da devlete ait piyango ve bahis şirketi Singapore Pools'a yönelik siber saldırıda 494 bin müşterinin kişisel verilerinin ele geçirildiği bildirildi.",
+    "date": "29.12.2026",
+    "story_filename": "20261229_1801_aa_36608586_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_1801_aa_36608586_agency.png",
+    "story_sha": "0f39146b815e1641900d20ea8365c5e53a5e1c64",
+    "post_filename": "20261229_1801_aa_36608586_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_1801_aa_36608586_post4x5.png",
+    "post_sha": "10824fb3ee454ae26ebf98e021b665fcaf21e549",
+    "prepared_at": "2026-12-29T18:01:55.158763+03:00"
   }
 ]
