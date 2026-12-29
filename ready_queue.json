@@ -913,5 +913,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261230_0002_aa_93b5c1df_post4x5.png",
     "post_sha": "16e84f9a9e8d97057faa805f0c55aaba51647721",
     "prepared_at": "2026-12-30T00:02:11.528391+03:00"
+  },
+  {
+    "uid": "a2bfb5c52494ce316c47c797",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/gundem/sivasin-zara-ilcesinde-egitime-1-gun-ara-verildi/4175097",
+    "title": "Sivas'ın Zara ilçesinde eğitime 1 gün ara verildi",
+    "summary": "Sivas'ın Zara ilçesinde olumsuz hava koşulları nedeniyle yarın eğitime ara verildi.",
+    "date": "30.12.2026",
+    "story_filename": "20261230_0002_aa_a2bfb5c5_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261230_0002_aa_a2bfb5c5_agency.png",
+    "story_sha": "bd1b65fed7772b2cf279fe8f60df03edf4c90e2f",
+    "post_filename": "20261230_0002_aa_a2bfb5c5_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261230_0002_aa_a2bfb5c5_post4x5.png",
+    "post_sha": "78d9a8373786b0b665ba7d5429c461b10b40a417",
+    "prepared_at": "2026-12-30T00:02:19.551888+03:00"
   }
 ]
