@@ -643,5 +643,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_2001_aa_365fdd64_post4x5.png",
     "post_sha": "2c180123afb15f032001c53b22c3128fff358b5e",
     "prepared_at": "2026-12-29T20:01:44.664641+03:00"
+  },
+  {
+    "uid": "185802cbdacf060d8969de71",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-618-konteyner-ve-1497-cadir-kuruldu/4174940",
+    "title": "Van'ın Muradiye ilçesinde 618 konteyner ve 1497 çadır kuruldu",
+    "summary": "Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından vatandaşlar için 618 konteyner, hayvanlar için de 1497 çadır kuruldu.",
+    "date": "29.12.2026",
+    "story_filename": "20261229_2001_aa_185802cb_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_2001_aa_185802cb_agency.png",
+    "story_sha": "59bde48d7ce7e5cabfd7d414f6e0e68209c07686",
+    "post_filename": "20261229_2001_aa_185802cb_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_2001_aa_185802cb_post4x5.png",
+    "post_sha": "1149e14614163c707bcc93a1cf068a18d22f535d",
+    "prepared_at": "2026-12-29T20:01:50.704409+03:00"
   }
 ]
