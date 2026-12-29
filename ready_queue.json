@@ -718,5 +718,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_0206_aa_0fd41978_post4x5.png",
     "post_sha": "5985a3fa885b982b99d188ebaf8c914a4472f9ad",
     "prepared_at": "2026-12-29T02:07:00.900816"
+  },
+  {
+    "uid": "50000ed44d0c4c6971e45c2b",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/dunya/latin-amerika-ulkelerinde-abdnin-kubaya-saldirisi-protesto-edildi/4174113",
+    "title": "Latin Amerika ülkelerinde ABD'nin Küba'ya saldırısı protesto edildi",
+    "summary": "ABD ordusu Küba'ya yönelik hava saldırısı protesto gösterileri Latin Amerika ülkelerinde düzenlendi. Protesto, ABD'nin küba müdahalesi karşıtıydı ve çeşitli ülkelerde gerçekleşti.",
+    "date": "29.12.2026",
+    "story_filename": "20261229_0502_aa_50000ed4_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_0502_aa_50000ed4_agency.png",
+    "story_sha": "8d9fd86dd26685ad69b30fcab98af86a85c02a90",
+    "post_filename": "20261229_0502_aa_50000ed4_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_0502_aa_50000ed4_post4x5.png",
+    "post_sha": "a251b79c983f7b2cc609d855417b158766ce71f4",
+    "prepared_at": "2026-12-29T05:02:42.560948"
   }
 ]
