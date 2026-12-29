@@ -733,5 +733,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_1902_aa_9cf73e94_post4x5.png",
     "post_sha": "2c85eb98cc8756e91c3e5e3acda19a1c7998867a",
     "prepared_at": "2026-12-29T19:02:13.479440+03:00"
+  },
+  {
+    "uid": "bc9b4e367c79fc38e112dd24",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/spor/fenerbahcede-super-kupa-motivasyonu/4174887",
+    "title": "Fenerbahçe'de \"Süper Kupa\" motivasyonu",
+    "summary": "Fenerbahçe'nin golcü oyuncusu Mason Greenwood, Süper Kupa'ya odaklandıklarını ve kupanın sahibi olmak istediklerini söyledi.",
+    "date": "29.12.2026",
+    "story_filename": "20261229_1902_aa_bc9b4e36_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_1902_aa_bc9b4e36_agency.png",
+    "story_sha": "18ba5a603292d3b818d3fc12296ac19e4ab95f15",
+    "post_filename": "20261229_1902_aa_bc9b4e36_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_1902_aa_bc9b4e36_post4x5.png",
+    "post_sha": "1bbb3ebf7f78c51459c4cef77e73ca96ff6a500a",
+    "prepared_at": "2026-12-29T19:02:20.931257+03:00"
   }
 ]
