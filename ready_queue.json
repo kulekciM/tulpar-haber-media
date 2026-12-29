@@ -823,5 +823,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_1101_aa_da8871a8_post4x5.png",
     "post_sha": "dffcf4321653b6116dea658486767cd3982bf988",
     "prepared_at": "2026-12-29T11:02:02.409618"
+  },
+  {
+    "uid": "03da3909b1793e467266577b",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/bilim-teknoloji/japon-hukumetinin-dosya-paylasim-sistemine-siber-saldirida-yaklasik-61-bin-veri-sizdirilmis-olabilir/4174474",
+    "title": "Japon hükümetinin dosya paylaşım sistemine siber saldırıda yaklaşık 61 bin veri sızdırılmış olabilir",
+    "summary": "Japonya'da hükümetin dosya paylaşım sistemine düzenlenen siber saldırıda, kamu çalışanları ve diğer kişilere ait yaklaşık 61 bin veri kaydının sızdırılmış olabileceği bildirildi.",
+    "date": "29.12.2026",
+    "story_filename": "20261229_1102_aa_03da3909_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_1102_aa_03da3909_agency.png",
+    "story_sha": "a18cb71b864c5eeb18fb42064a5a181bbad3e8c3",
+    "post_filename": "20261229_1102_aa_03da3909_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_1102_aa_03da3909_post4x5.png",
+    "post_sha": "77f118a5bb393eb6d460d98c98046ea7b6009e48",
+    "prepared_at": "2026-12-29T11:02:08.591628"
   }
 ]
