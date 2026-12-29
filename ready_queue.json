@@ -838,5 +838,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_0804_aa_5be62a21_post4x5.png",
     "post_sha": "9ab540ecdf5b961ab7d124a74cf84353bbd73f6d",
     "prepared_at": "2026-12-29T08:04:08.562816"
+  },
+  {
+    "uid": "a4fe06b3f805699ec5937463",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-claudeda-kullanicilarin-tepkisine-yol-acan-veri-toplama-testini-kaldirdi/4174220",
+    "title": "Anthropic, Claude'da kullanıcıların tepkisine yol açan veri toplama testini kaldırdı",
+    "summary": "ABD merkezli yapay zeka şirketi Anthropic, Claude'un masaüstü uygulamasında kullanıcıların bilgisayarlarından veri toplayan testi sonlandırdığını ve elde edilen verilerin silindiğini duyurdu.",
+    "date": "29.12.2026",
+    "story_filename": "20261229_0804_aa_a4fe06b3_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_0804_aa_a4fe06b3_agency.png",
+    "story_sha": "3a3e0750084187fc2cfbcb2ffe4c6cc2d34e8909",
+    "post_filename": "20261229_0804_aa_a4fe06b3_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_0804_aa_a4fe06b3_post4x5.png",
+    "post_sha": "2fd29e47b07b64fa008bf1ff93f144224c9f47ac",
+    "prepared_at": "2026-12-29T08:04:14.596115"
   }
 ]
