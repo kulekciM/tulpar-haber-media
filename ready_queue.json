@@ -793,5 +793,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_0901_aa_77332a2e_post4x5.png",
     "post_sha": "6506c701a27fc0dd8410d726f0e3dd9c4ac636a0",
     "prepared_at": "2026-12-29T09:01:42.617568"
+  },
+  {
+    "uid": "c42a572dda5f546798c9f202",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/analiz/eisenkot-netanyahunun-izinden-gidiyor/4174365",
+    "title": "Eisenkot, Netanyahu'nun izinden gidiyor",
+    "summary": "İsrail içindeki hükümet karşıtı gösteriler bu yoğunlukta devam ederse Eisenkot'un ılımlılığı lafta kalacak ve Netanyahu'nun savaşı da bu kez onun imzasıyla sürecek.",
+    "date": "29.12.2026",
+    "story_filename": "20261229_0901_aa_c42a572d_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_0901_aa_c42a572d_agency.png",
+    "story_sha": "4095cea948db0cd2ebd8f91c5232fbfc77acc3fe",
+    "post_filename": "20261229_0901_aa_c42a572d_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_0901_aa_c42a572d_post4x5.png",
+    "post_sha": "28af2866bdca7b105238af40293fd027b00db518",
+    "prepared_at": "2026-12-29T09:01:48.643679"
   }
 ]
