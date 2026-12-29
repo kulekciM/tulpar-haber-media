@@ -688,5 +688,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_2101_aa_fe76d341_post4x5.png",
     "post_sha": "a952a212cdd4faecef27a48fa6a1d384a02b2cdd",
     "prepared_at": "2026-12-29T21:02:03.015459+03:00"
+  },
+  {
+    "uid": "c7e57068e0b44a57c07dc819",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/bilim-teknoloji/abdde-onde-gelen-yapay-zeka-sirketlerinin-ceolari-kongre-karsisina-cikacak/4174978",
+    "title": "ABD'de önde gelen yapay zeka şirketlerinin CEO'ları, Kongre karşısına çıkacak",
+    "summary": "ABD'de önde gelen yapay zeka şirketlerinden Anthropic, Alphabet, Meta, OpenAI ve SpaceX'in üst yöneticilerinin (CEO), 9 Şubat 2027'de düzenlenecek Kongre oturumuna katılacağı bildirildi.",
+    "date": "29.12.2026",
+    "story_filename": "20261229_2102_aa_c7e57068_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_2102_aa_c7e57068_agency.png",
+    "story_sha": "b407e8bad32c136557bf03344ea00c8620422462",
+    "post_filename": "20261229_2102_aa_c7e57068_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_2102_aa_c7e57068_post4x5.png",
+    "post_sha": "f522f60b4ef37acc962220ae7a02be7764775c3d",
+    "prepared_at": "2026-12-29T21:02:08.930333+03:00"
   }
 ]
