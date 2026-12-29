@@ -793,5 +793,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_0803_aa_edcf44f3_post4x5.png",
     "post_sha": "648269a6364b41806e381bb1365160733158b043",
     "prepared_at": "2026-12-29T08:03:48.890303"
+  },
+  {
+    "uid": "3c76a99ce4eb42284e5d57af",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/spor/nbade-boston-celtics-ust-uste-12-galibiyetini-aldi/4174218",
+    "title": "NBA'de Boston Celtics üst üste 12. galibiyetini aldı",
+    "summary": "Amerikan Basketbol Ligi'nde (NBA) Cleveland Cavaliers'ı 134-120 yenen Boston Celtics üst üste 12. galibiyetini aldı.",
+    "date": "29.12.2026",
+    "story_filename": "20261229_0803_aa_3c76a99c_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_0803_aa_3c76a99c_agency.png",
+    "story_sha": "b2c4b1fe76400e8efa451d3bee4b61c3cb812ed3",
+    "post_filename": "20261229_0803_aa_3c76a99c_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_0803_aa_3c76a99c_post4x5.png",
+    "post_sha": "6494c8ce2693e4e75228982e228760dd666854f1",
+    "prepared_at": "2026-12-29T08:03:55.516448"
   }
 ]
