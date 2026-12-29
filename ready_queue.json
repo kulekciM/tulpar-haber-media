@@ -658,5 +658,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_2101_aa_e21bc49b_post4x5.png",
     "post_sha": "cb7ef4c1d37002f3517f811623a81decd82f22fc",
     "prepared_at": "2026-12-29T21:01:49.883690+03:00"
+  },
+  {
+    "uid": "ea00f707ae620021224cd900",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/bilim-teknoloji/alman-e-posta-platformu-cleverreache-siber-saldiri-duzenlendi/4174996",
+    "title": "Alman e-posta platformu CleverReach'e siber saldırı düzenlendi",
+    "summary": "Almanya merkezli e-posta pazarlama ve toplu bülten gönderim platformu CleverReach, sistemlerine düzenlenen siber saldırıda bazı kişisel ve teknik verilerin etkilendiğini duyurdu.",
+    "date": "29.12.2026",
+    "story_filename": "20261229_2101_aa_ea00f707_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_2101_aa_ea00f707_agency.png",
+    "story_sha": "1d56800f65de1ef05980ac28a698fc338ccb19cb",
+    "post_filename": "20261229_2101_aa_ea00f707_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_2101_aa_ea00f707_post4x5.png",
+    "post_sha": "078d3f499c49f6524b90cf7e63493476042c005c",
+    "prepared_at": "2026-12-29T21:01:56.266903+03:00"
   }
 ]
