@@ -793,5 +793,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_1101_aa_02f5d887_post4x5.png",
     "post_sha": "d73ac23f137e563ad1021b53b3b975b3348d90fb",
     "prepared_at": "2026-12-29T11:01:50.445963"
+  },
+  {
+    "uid": "c2682615fc3d6e282a182d88",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/dunya/abdnin-kubaya-saldiri-icin-gerekce-gosterdigi-silahlar-tartisma-konusu-oldu/4174486",
+    "title": "ABD'nin Küba'ya saldırı için gerekçe gösterdiği \"silahlar\" tartışma konusu oldu",
+    "summary": "ABD, Küba'ya saldırı gerekçesi olarak gösterdiği \"silahları\" çok gelişmiş ve \"ana karaya doğrudan tehdit\" olarak nitelese de kanıt olarak sunulan fotoğraflardaki İHA'lar, su altı aracı ve tekne uzmanlarca \"etkisiz bir tehdit\" olarak görülüyor.",
+    "date": "29.12.2026",
+    "story_filename": "20261229_1101_aa_c2682615_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_1101_aa_c2682615_agency.png",
+    "story_sha": "92d7b512466bcb9f48fbc09ca3ad6f685b0de2cc",
+    "post_filename": "20261229_1101_aa_c2682615_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261229_1101_aa_c2682615_post4x5.png",
+    "post_sha": "1e30a84d2b48d58de86834a724c132bd607926ec",
+    "prepared_at": "2026-12-29T11:01:57.020776"
   }
 ]
