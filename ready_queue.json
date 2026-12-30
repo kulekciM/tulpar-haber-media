@@ -148,5 +148,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261230_1104_aa_dbc82dd5_post4x5.png",
     "post_sha": "d7e75aaefbb1782693d76afa0ad5684ddc76a905",
     "prepared_at": "2026-12-30T11:04:28.816219+03:00"
+  },
+  {
+    "uid": "a40f143e8fee0acfc2f42f35",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/dunya/hirvatistanda-bankalara-ve-market-zincirine-yonelik-siber-saldiri-duzenlendi/4175385",
+    "title": "Hırvatistan'da bankalara ve market zincirine yönelik saldırı düzenlendi",
+    "summary": "Hırvatistan'daki bazı bankalar ve büyük bir market zincirine siber saldırı yapıldı. Hukuk ve siber güvenlik organları, saldırıyı araştırmak ve verileri korumak için harekete geçti.",
+    "date": "30.12.2026",
+    "story_filename": "20261230_1104_aa_a40f143e_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261230_1104_aa_a40f143e_agency.png",
+    "story_sha": "37bf3353f474771cbd2987ce04b473ab327ad8f0",
+    "post_filename": "20261230_1104_aa_a40f143e_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261230_1104_aa_a40f143e_post4x5.png",
+    "post_sha": "deb6fb38e9a6d52936f0b570d59e224c8bb28b36",
+    "prepared_at": "2026-12-30T11:04:54.696394+03:00"
   }
 ]
