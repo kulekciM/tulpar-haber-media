@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "uid": "fde63dde1b9bf6c7e3e29832",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/dunya/gazzede-ateskese-ragmen-devam-eden-israil-saldirilarinda-bir-filistinli-hayatini-kaybetti/4175765",
+    "title": "Gazze'de ateşkese rağmen devam eden İsrail saldırılarında bir Filistinli hayatını kaybetti",
+    "summary": "Gazze Şeridi'nin kuzeyinde İsrail'in ateşkese rağmen düzenlediği saldırılarda daha önce yaralanan bir Filistinlinin hayatını kaybettiği, orta kesimdeki Deyr el-Belah kentinde ise 74 yaşındaki bir kişinin açılan ateş sonucu yaralandığı bildirildi.",
+    "date": "30.12.2026",
+    "story_filename": "20261230_1501_aa_fde63dde_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261230_1501_aa_fde63dde_agency.png",
+    "story_sha": "3b14852f79705cd95a253fe4ad35dccf051a13fd",
+    "post_filename": "20261230_1501_aa_fde63dde_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261230_1501_aa_fde63dde_post4x5.png",
+    "post_sha": "c8c2a8bd29d00904ddefb72c6e952896ab1ea9db",
+    "prepared_at": "2026-12-30T15:01:49.408679+03:00"
+  }
+]
