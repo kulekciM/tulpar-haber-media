@@ -13,5 +13,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261230_1901_aa_422faebe_post4x5.png",
     "post_sha": "e1447eeb91bcd07310d9158adc3bd6ccfc2badef",
     "prepared_at": "2026-12-30T19:01:37.273267+03:00"
+  },
+  {
+    "uid": "59dc468c45acbd60fb5dc92d",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4176029",
+    "title": "Borsa günü yükselişle tamamladı",
+    "summary": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,36 değer kazanarak 11.516,85 puandan tamamladı.",
+    "date": "30.12.2026",
+    "story_filename": "20261230_1901_aa_59dc468c_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261230_1901_aa_59dc468c_agency.png",
+    "story_sha": "2de5c0a0f5e157f7640b82842e089067b12aca78",
+    "post_filename": "20261230_1901_aa_59dc468c_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261230_1901_aa_59dc468c_post4x5.png",
+    "post_sha": "55e451f97eb31a592f9e6d30e5dd10cd41d2ccea",
+    "prepared_at": "2026-12-30T19:01:42.628104+03:00"
   }
 ]
