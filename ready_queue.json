@@ -133,5 +133,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261230_1103_dha_82c54748_post4x5.png",
     "post_sha": "5eedac321befd55d2c020d15c5b30ccb4535588c",
     "prepared_at": "2026-12-30T11:03:33.248304+03:00"
+  },
+  {
+    "uid": "dbc82dd531940de447a6e7e0",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/dunya/abdde-bu-yil-bildirilen-kizamik-vakalarinin-sayisi-10-bine-yaklasti/4175397",
+    "title": "ABD'de bu yıl bildirilen kızamık vakaları 10 bin'e yaklaştı",
+    "summary": "ABD'de bu yıl bildirilen kızamık vakaları 10.000'e yaklaştı. Salgın nedeniyle hayatını kaybeden 23 kişi.",
+    "date": "30.12.2026",
+    "story_filename": "20261230_1104_aa_dbc82dd5_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261230_1104_aa_dbc82dd5_agency.png",
+    "story_sha": "23fb1f56692ab177ce530f88a6ea27be9f096b5c",
+    "post_filename": "20261230_1104_aa_dbc82dd5_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261230_1104_aa_dbc82dd5_post4x5.png",
+    "post_sha": "d7e75aaefbb1782693d76afa0ad5684ddc76a905",
+    "prepared_at": "2026-12-30T11:04:28.816219+03:00"
   }
 ]
