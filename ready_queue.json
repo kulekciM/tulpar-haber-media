@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "uid": "812ba39241f2aea3a956eb4c",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/dunya/sudanda-al-jazeera-kameramani-iha-saldirisinda-hayatini-kaybetti/4176355",
+    "title": "Sudan'da Al Jazeera kameramanı İHA saldırısında hayatını kaybetti.",
+    "summary": "Al Jazeera kameramanı Ettayyib Hasan, Sudan'da ordu ile Hızlı Destek Kuvvetleri (HDK) arasında çatışmaların sürdüğü bir İHA saldırısında hayatını kaybetti. Bu bilgi Al Jazeera'dan geldi.",
+    "date": "31.12.2026",
+    "story_filename": "20261231_0505_aa_812ba392_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261231_0505_aa_812ba392_agency.png",
+    "story_sha": "5f5193fde8d1bc04146dbd908ec215d6be186caf",
+    "post_filename": "20261231_0505_aa_812ba392_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261231_0505_aa_812ba392_post4x5.png",
+    "post_sha": "fdd87d72f490c1cff0848cfd6314788f699bdd64",
+    "prepared_at": "2026-12-31T05:05:24.378650+03:00"
+  }
+]
