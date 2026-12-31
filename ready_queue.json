@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "uid": "102117db647a6cbbc36cb3da",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/dunya/iran-disisleri-bakani-erakci-savasa-her-zamankinden-daha-hazirlikliyiz/4176642",
+    "title": "İran Dışişleri Bakanı Erakçi: Savaşa her zamankinden daha hazırlıklıyız",
+    "summary": "İran Dışişleri Bakanı Abbas Erakçi, ülkesine yönelik askeri tehditlere tepki olarak açıklama yaptı. Erakçi, İran'ın savaşa her zamankinden daha hazırlıklı olduğunu belirtti.",
+    "date": "31.12.2026",
+    "story_filename": "20261231_1201_aa_102117db_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261231_1201_aa_102117db_agency.png",
+    "story_sha": "adcc7066a2f866cea3429f13b139867e011d8861",
+    "post_filename": "20261231_1201_aa_102117db_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261231_1201_aa_102117db_post4x5.png",
+    "post_sha": "98e175770baecd7cde0e73183ccd2cb6406fd655",
+    "prepared_at": "2026-12-31T12:02:00.068470+03:00"
+  }
+]
