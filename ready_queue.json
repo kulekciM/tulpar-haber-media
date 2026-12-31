@@ -43,5 +43,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_0001_dha_97364921_post4x5.png",
     "post_sha": "781a5d4d40797c086d3ce46baeed2c190bb56e67",
     "prepared_at": "2027-01-01T00:02:00.345936+03:00"
+  },
+  {
+    "uid": "67466d79e979a7ced85d3102",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/bilim-teknoloji/aselsan-2026da-ilklere-imza-atti/4177497",
+    "title": "ASELSAN 2026'da ilklere imza attı",
+    "summary": "Türk savunma sanayisinin lider şirketlerinden ASELSAN, 2026 yılında bir dizi ilke imza attı.",
+    "date": "01.01.2027",
+    "story_filename": "20270101_0002_aa_67466d79_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_0002_aa_67466d79_agency.png",
+    "story_sha": "29199a9605ec3d722aa167c7fa283bcfefcfdee2",
+    "post_filename": "20270101_0002_aa_67466d79_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_0002_aa_67466d79_post4x5.png",
+    "post_sha": "7b22c6ec1a44fdca965d963299a12d5dabf9fafe",
+    "prepared_at": "2027-01-01T00:02:06.736850+03:00"
   }
 ]
