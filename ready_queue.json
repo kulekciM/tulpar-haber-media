@@ -43,5 +43,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261231_2301_aa_c5b3cf0f_post4x5.png",
     "post_sha": "ccca319ca5ac5ab65193ac2a99d6d380128cb741",
     "prepared_at": "2026-12-31T23:01:50.047510+03:00"
+  },
+  {
+    "uid": "5f62602410e67d55da787e74",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/dunya/fransada-siber-saldiri-nedeniyle-kimlik-pasaport-ve-ehliyet-islemlerinin-yapildigi-site-askiya-alindi/4177429",
+    "title": "Fransa'da siber saldırı nedeniyle kimlik, pasaport ve ehliyet işlemlerinin yapıldığı site askıya alındı",
+    "summary": "Fransa'da bankalar ve kamu kuruluşları son dönemlerde artan siber saldırıların hedefi olurken kimlik, pasaport ve ehliyet işlemlerinin yürütüldüğü internet sitesi, veri sızıntısı nedeniyle geçici olarak erişime kapatıldı.",
+    "date": "31.12.2026",
+    "story_filename": "20261231_2301_aa_5f626024_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261231_2301_aa_5f626024_agency.png",
+    "story_sha": "60296a63b8eb3a24be5eac88e4d6d3d409cd9a79",
+    "post_filename": "20261231_2301_aa_5f626024_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261231_2301_aa_5f626024_post4x5.png",
+    "post_sha": "4c73d6d30656b1416f012508d3d2673ab4d8cde0",
+    "prepared_at": "2026-12-31T23:01:55.020675+03:00"
   }
 ]
