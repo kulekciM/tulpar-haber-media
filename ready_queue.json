@@ -58,5 +58,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261231_1401_aa_dbd90a45_post4x5.png",
     "post_sha": "53e297e281cef8aa344cdd355e6356eac60597bd",
     "prepared_at": "2026-12-31T14:01:50.109325+03:00"
+  },
+  {
+    "uid": "05008ae41f7a480225bbac78",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/dunya/nyt-trump-cin-otomobillerini-2042ye-kadar-yasaklayan-yasayi-imzaladi/4176922",
+    "title": "NYT: Trump, Çin otomobillerini 2042'ye kadar yasaklayan yasayı imzaladı",
+    "summary": "ABD Başkanı Donald Trump, Çin otomobillerinin ithalatını, satışını ve üretimini en az 2042 yılına kadar yasaklayan yasayı imzalayarak yürürlüğe koydu.",
+    "date": "31.12.2026",
+    "story_filename": "20261231_1401_aa_05008ae4_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261231_1401_aa_05008ae4_agency.png",
+    "story_sha": "cd73b5fecac7aec45ee3aa6dd74c7bd125886fcd",
+    "post_filename": "20261231_1401_aa_05008ae4_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261231_1401_aa_05008ae4_post4x5.png",
+    "post_sha": "c350114d57899ccb7520be72c95a70689a7a3d4d",
+    "prepared_at": "2026-12-31T14:01:55.183255+03:00"
   }
 ]
