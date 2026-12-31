@@ -13,5 +13,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261231_1101_aa_fc498904_post4x5.png",
     "post_sha": "04df782b1371e0a73193b801b4d67017e62c2359",
     "prepared_at": "2026-12-31T11:01:39.384272+03:00"
+  },
+  {
+    "uid": "f8c527f315a06cd1ace54fa2",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/bilim-teknoloji/abdde-yapay-zeka-laboratuvarlarinin-matematiksel-kesiflerinin-bazi-sifrelemeleri-riske-attigi-belirlendi/4176469",
+    "title": "ABD: Yapay zeka laboratuvarları bazı şifrelemeleri riske atıyor",
+    "summary": "ABD istihbarat ve siber güvenlik kurumları, gelişmiş yapay zeka laboratuvarlarındaki matematiksel keşiflerin geleneksel şifreleme yöntemlerinin bazılarını riske attığını belirledi.",
+    "date": "31.12.2026",
+    "story_filename": "20261231_1101_aa_f8c527f3_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261231_1101_aa_f8c527f3_agency.png",
+    "story_sha": "40fb628f398ac9a6710987f035304b29034387c7",
+    "post_filename": "20261231_1101_aa_f8c527f3_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261231_1101_aa_f8c527f3_post4x5.png",
+    "post_sha": "f5552b8f9caf817adfe5396f4084b980e9ad7076",
+    "prepared_at": "2026-12-31T11:01:53.653637+03:00"
   }
 ]
