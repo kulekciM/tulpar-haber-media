@@ -58,5 +58,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_0002_aa_67466d79_post4x5.png",
     "post_sha": "7b22c6ec1a44fdca965d963299a12d5dabf9fafe",
     "prepared_at": "2027-01-01T00:02:06.736850+03:00"
+  },
+  {
+    "uid": "b7122e41eec6fc359cb90d5e",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/ekonomi/bakan-kacir-toggun-2026-uretim-verilerini-paylasti/4177481",
+    "title": "Bakan Kacır, Togg'un 2026 üretim verilerini paylaştı",
+    "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, 2026'da 61 bin 222 Togg'un üretildiğini, yollara çıkan Togg sayısının 150 bin 52'ye ulaştığını bildirdi.",
+    "date": "01.01.2027",
+    "story_filename": "20270101_0002_aa_b7122e41_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_0002_aa_b7122e41_agency.png",
+    "story_sha": "85fea7757adb74ea624cff6ac6e5eaa428982368",
+    "post_filename": "20270101_0002_aa_b7122e41_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_0002_aa_b7122e41_post4x5.png",
+    "post_sha": "308a654e1e9d6c0e7ca9f7b3d2c427d27cb787b0",
+    "prepared_at": "2027-01-01T00:02:13.467191+03:00"
   }
 ]
