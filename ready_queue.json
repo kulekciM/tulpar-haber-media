@@ -43,5 +43,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_0201_dha_23324142_post4x5.png",
     "post_sha": "cec5cb783413f56f5e0820c8f3b15546afd5ede7",
     "prepared_at": "2027-01-01T02:01:51.636785+03:00"
+  },
+  {
+    "uid": "83036e807b3732b25cd7c645",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/gundem/milli-piyangonun-yilbasi-ozel-cekilisi/4177572",
+    "title": "Milli Piyango'nun yılbaşı özel çekilişi",
+    "summary": "Milli Piyango tarafından düzenlenen yılbaşı özel çekilişinde ikramiye kazanan numaraların tam listesi açıklandı.",
+    "date": "01.01.2027",
+    "story_filename": "20270101_0201_aa_83036e80_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_0201_aa_83036e80_agency.png",
+    "story_sha": "fcb459e7d9c949f128a44e6126a2152de509aa1c",
+    "post_filename": "20270101_0201_aa_83036e80_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_0201_aa_83036e80_post4x5.png",
+    "post_sha": "9406f71b2678406c5102d70062d6b54b4b7afb36",
+    "prepared_at": "2027-01-01T02:01:58.317934+03:00"
   }
 ]
