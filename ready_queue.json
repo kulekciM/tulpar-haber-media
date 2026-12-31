@@ -58,5 +58,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261231_1208_aa_d4af8eaa_post4x5.png",
     "post_sha": "9b781e1d00dcbaab34f79661918d7d9033f0e428",
     "prepared_at": "2026-12-31T12:08:33.188511+03:00"
+  },
+  {
+    "uid": "3a349917e5db0631eca11d29",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/dunya/siber-saldiri-avustralyali-perakende-sirketi-woolworthsa-647-milyon-dolara-mal-oldu/4176565",
+    "title": "Siber saldırı Woolworths'a 647 milyon dolar maliyetiyle sonuçlandı",
+    "summary": "Avustralya'nın büyük perakende şirketi Woolworths Group, siber saldırı sonucu yaklaşık 647 milyon ABD doları büyüklüğünde satış kaybı yaşadığını açıkladı. Şirket, olayın mali etkilerini ifşa etti.",
+    "date": "31.12.2026",
+    "story_filename": "20261231_1208_aa_3a349917_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261231_1208_aa_3a349917_agency.png",
+    "story_sha": "5807db618ffc398effd66bc6d031481e394cd629",
+    "post_filename": "20261231_1208_aa_3a349917_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261231_1208_aa_3a349917_post4x5.png",
+    "post_sha": "303e7261b27add24c303b9b2cd88dcc62705ad14",
+    "prepared_at": "2026-12-31T12:08:40.255972+03:00"
   }
 ]
