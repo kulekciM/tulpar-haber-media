@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "uid": "191f5c7fc07596a4769b2652",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/ekonomi/avrupa-borsalari-yilin-son-islem-gununu-karisik-seyirle-tamamladi/4177408",
+    "title": "Avrupa borsaları yılın son işlem gününü karışık seyirle tamamladı",
+    "summary": "Avrupa borsaları, yılbaşı arifesi nedeniyle işlem hacimlerinin düşük kaldığı haftanın dördüncü işlem gününü karışık seyirle tamamladı.",
+    "date": "31.12.2026",
+    "story_filename": "20261231_2201_aa_191f5c7f_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261231_2201_aa_191f5c7f_agency.png",
+    "story_sha": "8eef0cdfd180449f0e75ffbb0b847af02fe3f50b",
+    "post_filename": "20261231_2201_aa_191f5c7f_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20261231_2201_aa_191f5c7f_post4x5.png",
+    "post_sha": "96d6c48f13988816d89a8c083262142eb1e8ffca",
+    "prepared_at": "2026-12-31T22:01:41.685047+03:00"
+  }
+]
