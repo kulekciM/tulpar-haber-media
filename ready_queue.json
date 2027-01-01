@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "uid": "5dbe3e95fa5497e89d5ff97b",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/dunya/kanada-basbakani-carney-abdnin-gumruk-vergisi-artisinin-hicbir-hakli-gerekcesi-olmadigini-belirtti/4177667",
+    "title": "Carney: ABD'in Kanada araba gümrük artışına hiçbir haklı gerekçe yok",
+    "summary": "ABD, Kanada menşeli binek araçlara yönelik gümrük vergisini yüzde 35'e çıkarma kararını aldı. Kanada Başbakanı Mark Carney, bu kararın hiçbir haklı gerekçesi olmadığını belirtti.",
+    "date": "01.01.2027",
+    "story_filename": "20270101_1004_aa_5dbe3e95_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_1004_aa_5dbe3e95_agency.png",
+    "story_sha": "a6329c04e86b32e5ddca7e187494e02f6f92acc9",
+    "post_filename": "20270101_1004_aa_5dbe3e95_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_1004_aa_5dbe3e95_post4x5.png",
+    "post_sha": "c4c398319be673f00f3b40053b976f8cd186f9d9",
+    "prepared_at": "2027-01-01T10:04:51.142007+03:00"
+  }
+]
