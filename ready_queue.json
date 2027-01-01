@@ -13,5 +13,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_0901_aa_398d4a00_post4x5.png",
     "post_sha": "4d938cd8a394ebd77f915c31f35bea7f42c6befd",
     "prepared_at": "2027-01-01T09:02:03.166522+03:00"
+  },
+  {
+    "uid": "d179afdbaee1ab20713f0a00",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/dunya/israilin-yeni-yilin-ilk-saatlerinde-gazzeye-duzenledigi-saldirida-6-filistinli-hayatini-kaybetti/4177641",
+    "title": "İsrail'in Gazze'deki saldırısında 6 Filistinli hayatını kaybetti",
+    "summary": "İsrail ordusu, yeni yılın ilk günü sabaha doğru Gazze kentinin doğusundaki bir eve topçu saldırısı gerçekleştirdi. Saldırısında 6 Filistinli hayatını kaybetti. Ölenlerin arasında kadın ve çocuklar da bulundu.",
+    "date": "01.01.2027",
+    "story_filename": "20270101_0902_aa_d179afdb_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_0902_aa_d179afdb_agency.png",
+    "story_sha": "1d9c644ee13d2fc8c8e7351b56f67815e76bbafd",
+    "post_filename": "20270101_0902_aa_d179afdb_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_0902_aa_d179afdb_post4x5.png",
+    "post_sha": "14518c59f3c5df334153c86f0df815bd5f78ddac",
+    "prepared_at": "2027-01-01T09:02:31.744472+03:00"
   }
 ]
