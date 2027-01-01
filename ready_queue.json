@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "uid": "a6b29274b2ee34a18475b5a9",
+    "source": "DHA",
+    "url": "https://www.dha.com.tr/gundem/afad-2026da-37-bin-332-deprem-izlendi-3010942",
+    "title": "AFAD: 2026'da 37 bin 332 deprem izlendi",
+    "summary": "Afet ve Acil Durum Yönetimi Başkanlığı (AFAD), 2026 yılında 1215 deprem gözlem istasyonu ile izlenen deprem sayısının 37 bin 332 olduğunu duyurdu.",
+    "date": "01.01.2027",
+    "story_filename": "20270101_1501_dha_a6b29274_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_1501_dha_a6b29274_agency.png",
+    "story_sha": "6a51308f8dbf2b822c972853cbb0b9151fa4d9bc",
+    "post_filename": "20270101_1501_dha_a6b29274_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_1501_dha_a6b29274_post4x5.png",
+    "post_sha": "6e6344590bafd8ae9255e71f52bb52b8bff7473d",
+    "prepared_at": "2027-01-01T15:01:33.793548+03:00"
+  }
+]
