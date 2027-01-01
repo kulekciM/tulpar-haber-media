@@ -58,5 +58,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_1901_dha_6e4d5d90_post4x5.png",
     "post_sha": "0718611e40ea432183ed3865b448b4321cc1f64b",
     "prepared_at": "2027-01-01T19:01:39.789131+03:00"
+  },
+  {
+    "uid": "de36468607d4ff3c67e6c31b",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/ekonomi/roketsan-2026yi-kuresel-basari-ve-rekorlarla-kapatti/4178148",
+    "title": "ROKETSAN, 2026'yı küresel başarı ve rekorlarla kapattı",
+    "summary": "Türkiye'nin roket, füze ve mühimmat teknolojilerindeki öncü kuruluşu ROKETSAN, 2026 yılında küresel başarı ve rekorlara imza attı.",
+    "date": "01.01.2027",
+    "story_filename": "20270101_1901_aa_de364686_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_1901_aa_de364686_agency.png",
+    "story_sha": "e3c94e56aebf94829c710f4a14ad914783c2079b",
+    "post_filename": "20270101_1901_aa_de364686_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_1901_aa_de364686_post4x5.png",
+    "post_sha": "5479ff134c3d66960a9d278f1140c1def0d53449",
+    "prepared_at": "2027-01-01T19:01:45.011703+03:00"
   }
 ]
