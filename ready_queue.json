@@ -58,5 +58,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_1205_dha_e9582faa_post4x5.png",
     "post_sha": "ec3ab1e2fe720ae133921c634e9d0010649d729d",
     "prepared_at": "2027-01-01T12:05:38.463571+03:00"
+  },
+  {
+    "uid": "2a50fea31dc1537f3a4fb2a9",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/ekonomi/memurun-gozu-aralik-ayi-enflasyonunda/4177778",
+    "title": "Memurun gözü aralık ayı enflasyonunda",
+    "summary": "Asgari ücretin açıklanmasının ardından devlet memurları, sözleşmeliler ve emekliler, maaş artışına odaklandı.",
+    "date": "01.01.2027",
+    "story_filename": "20270101_1205_aa_2a50fea3_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_1205_aa_2a50fea3_agency.png",
+    "story_sha": "f001b31e766cb150f520987ad67ab826daddc5fe",
+    "post_filename": "20270101_1205_aa_2a50fea3_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_1205_aa_2a50fea3_post4x5.png",
+    "post_sha": "ecb736f7d332788309d95a1568ac434b1d18c38a",
+    "prepared_at": "2027-01-01T12:05:46.224283+03:00"
   }
 ]
