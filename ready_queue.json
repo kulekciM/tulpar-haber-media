@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "uid": "4acd2b092679dc76d2cdfa39",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/gundem/disisleri-bakani-fidandan-istanbulda-duzenlenen-filistine-destek-eylemine-iliskin-paylasim/4177809",
+    "title": "Dışişleri Bakanı Fidan, İstanbul'da Filistin destek eylemine ifade",
+    "summary": "Dışişleri Bakanı Hakan Fidan, İstanbul'da düzenlenen Filistin destek eylemine katıldı. \"Filistin özgürlüğüne kavuşuncaya kadar bu irade sarsılmayacak, bu ses susmayacak, bu mücadele kararlılıkla sürecektir\" ifadesiyle mücadele edileceğini vurguladı.",
+    "date": "01.01.2027",
+    "story_filename": "20270101_1202_aa_4acd2b09_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_1202_aa_4acd2b09_agency.png",
+    "story_sha": "df445395da01192e10e87a75576f689b80ea5dbe",
+    "post_filename": "20270101_1202_aa_4acd2b09_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_1202_aa_4acd2b09_post4x5.png",
+    "post_sha": "76c641436431509c8198d3f60aeea7ffadbf7a80",
+    "prepared_at": "2027-01-01T12:02:38.574718+03:00"
+  }
+]
