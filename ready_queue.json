@@ -28,5 +28,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_1203_dha_06b238f5_post4x5.png",
     "post_sha": "2da196ee04d153467c40e9c707a3940d1f932463",
     "prepared_at": "2027-01-01T12:03:07.771154+03:00"
+  },
+  {
+    "uid": "5cf34c9541d297e02ffe9f37",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/dunya/endonezyada-meydana-gelen-sellerde-4-kisi-oldu-13-kisi-kayboldu/4177823",
+    "title": "Endonezya'nın Sulawesi Adası'ndaki sellerde 4 kişi öldü, 13 kişi kayboldu",
+    "summary": "Endonezya'nın Sulawesi Adası'nda şiddetli yağışların yol açtığı sellerde 4 kişi hayatını kaybetti. 13 kişi kayboldu.",
+    "date": "01.01.2027",
+    "story_filename": "20270101_1203_aa_5cf34c95_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_1203_aa_5cf34c95_agency.png",
+    "story_sha": "20f3ada6dd121c271b0177da406e1ef878fa9c70",
+    "post_filename": "20270101_1203_aa_5cf34c95_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_1203_aa_5cf34c95_post4x5.png",
+    "post_sha": "5af8bda961534ed16adac56219337a9df8d17901",
+    "prepared_at": "2027-01-01T12:03:43.999196+03:00"
   }
 ]
