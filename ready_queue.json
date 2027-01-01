@@ -1,50 +1,5 @@
 [
   {
-    "uid": "a9888b426e8a64aaa3640b27",
-    "source": "AA",
-    "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-mhp-genel-baskani-bahcelinin-dogum-gununu-kutladi/4178039",
-    "title": "Cumhurbaşkanı Erdoğan, MHP Genel Başkanı Bahçeli'nin doğum gününü kutladı",
-    "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, MHP Genel Başkanı Devlet Bahçeli'nin doğum gününü kutladı.",
-    "date": "01.01.2027",
-    "story_filename": "20270101_1601_aa_a9888b42_agency.png",
-    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_1601_aa_a9888b42_agency.png",
-    "story_sha": "043fe1d8174d8f83ba63f887b29404e6838184da",
-    "post_filename": "20270101_1601_aa_a9888b42_post4x5.png",
-    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_1601_aa_a9888b42_post4x5.png",
-    "post_sha": "1270077453ccb08a48ecfc7eaac96febde845303",
-    "prepared_at": "2027-01-01T16:01:44.810209+03:00"
-  },
-  {
-    "uid": "ea5be6aec39875f5a99c8a07",
-    "source": "AA",
-    "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-rize-valiligine-ziyarette-bulundu/4178035",
-    "title": "Cumhurbaşkanı Erdoğan, Rize Valiliğine ziyarette bulundu",
-    "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Rize Valiliğini ziyaret etti.",
-    "date": "01.01.2027",
-    "story_filename": "20270101_1601_aa_ea5be6ae_agency.png",
-    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_1601_aa_ea5be6ae_agency.png",
-    "story_sha": "7d46c4cb5a2836c6a328ee1a70bdf59bf18c62d8",
-    "post_filename": "20270101_1601_aa_ea5be6ae_post4x5.png",
-    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_1601_aa_ea5be6ae_post4x5.png",
-    "post_sha": "f1adeeb2b1741bb24b2987f7c5f82e63de623559",
-    "prepared_at": "2027-01-01T16:01:49.474385+03:00"
-  },
-  {
-    "uid": "dade39d92931925910f7541b",
-    "source": "AA",
-    "url": "https://www.aa.com.tr/tr/dunya/taiz-abluka-isleri-ofisi-husilerin-camiye-duzenledigi-saldirida-onlarca-olu-ve-yarali-var/4178028",
-    "title": "Taiz Abluka İşleri Ofisi: Husilerin camiye düzenlediği saldırıda onlarca ölü ve yaralı var",
-    "summary": "Yemen'deki hükümete bağlı Taiz Abluka İşleri Ofisi, \"İran destekli Husilerin, Taiz kentinde cuma namazı sırasında bir camiyi bombalaması sonucu onlarca kişinin öldüğünü veya yaralandığını\" bildirdi.",
-    "date": "01.01.2027",
-    "story_filename": "20270101_1601_aa_dade39d9_agency.png",
-    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_1601_aa_dade39d9_agency.png",
-    "story_sha": "d85ad986c1d763e0187a80fd3189f990eb30b7b5",
-    "post_filename": "20270101_1601_aa_dade39d9_post4x5.png",
-    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_1601_aa_dade39d9_post4x5.png",
-    "post_sha": "4e07ccccb6426f6acc89307c3c14a6a070f3a9c8",
-    "prepared_at": "2027-01-01T16:01:54.535410+03:00"
-  },
-  {
     "uid": "25f327b1ebf84738cc9b0277",
     "source": "DHA",
     "url": "https://www.dha.com.tr/ekonomi/bakan-simsekten-2027-yili-gorunumu-paylasimi-3010966",
@@ -59,20 +14,5 @@
     "post_sha": "9e1e164e1bc09d77242698b3c161eff3c71380f3",
     "prepared_at": "2027-01-01T16:01:59.860327+03:00",
     "story_attempts": 1
-  },
-  {
-    "uid": "3898f174d1d0bec68ce66fbc",
-    "source": "AA",
-    "url": "https://www.aa.com.tr/tr/dunya/ukrayna-rusyanin-yilbasi-ateskesini-ihlal-etmesi-sonucu-6-sivil-hayatini-kaybetti/4178023",
-    "title": "Ukrayna: Rusya'nın yılbaşı ateşkesini ihlal etmesi sonucu 6 sivil hayatını kaybetti",
-    "summary": "Ukrayna Genelkurmay Başkanlığı, Rus ordusunun yılbaşı ateşkesini 5 bin 726 kez ihlal ettiğini, saldırılarda 6 kişinin yaşamını yitirdiğini duyurdu.",
-    "date": "01.01.2027",
-    "story_filename": "20270101_1602_aa_3898f174_agency.png",
-    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_1602_aa_3898f174_agency.png",
-    "story_sha": "02707a892622ee657633711f99cc40ec1ad9372b",
-    "post_filename": "20270101_1602_aa_3898f174_post4x5.png",
-    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_1602_aa_3898f174_post4x5.png",
-    "post_sha": "1f1c1cbe25a35939ef2abb388129f45eaec6b16e",
-    "prepared_at": "2027-01-01T16:02:04.708249+03:00"
   }
 ]
