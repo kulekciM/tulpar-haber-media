@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "uid": "f3be71ba536dba9eeecb8131",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/dunya/fransada-yilbasi-kutlamasi-sirasinda-meydana-gelen-patlamada-36-kisi-yaralandi/4178092",
+    "title": "Fransa'da yılbaşı kutlaması sırasında meydana gelen patlamada 36 kişi yaralandı",
+    "summary": "Fransa'nın Oise iline bağlı Montataire'de yılbaşı kutlaması sırasında meydana gelen patlamada 6'sı ağır, 36 kişi yaralandı.",
+    "date": "01.01.2027",
+    "story_filename": "20270101_1701_aa_f3be71ba_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_1701_aa_f3be71ba_agency.png",
+    "story_sha": "fb5c5a78a1121c6f07544e71afc2f46bb4dd8991",
+    "post_filename": "20270101_1701_aa_f3be71ba_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270101_1701_aa_f3be71ba_post4x5.png",
+    "post_sha": "d84d4c82014036f9c3f4c4b8eef94d8c720c3b9c",
+    "prepared_at": "2027-01-01T17:01:30.990474+03:00"
+  }
+]
