@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "uid": "0927e4f7ce9540ec99111a7d",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/dunya/israilin-eski-savunma-bakani-irana-saldiri-karari-nedeniyle-eisenkot-hukumetini-ve-trump-i-tebrik-etti/4179610",
+    "title": "İsrail'in eski Savunma Bakanı, İran'a saldırı kararı nedeniyle Eisenkot hükümetini ve Trump’ı tebrik etti",
+    "summary": "İsrail'in eski Savunma Bakanı Yisrael Katz, İran'a yönelik saldırı kararı nedeniyle İsrail hükümetini ve ABD Başkanı Donald Trump'ı tebrik etti.",
+    "date": "02.01.2027",
+    "story_filename": "20270102_1301_aa_0927e4f7_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270102_1301_aa_0927e4f7_agency.png",
+    "story_sha": "43c32ca4a43538e6802b309de041817e26d2a24a",
+    "post_filename": "20270102_1301_aa_0927e4f7_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270102_1301_aa_0927e4f7_post4x5.png",
+    "post_sha": "b7534e079da8a4ced9a4de46f59f667b2e1beac6",
+    "prepared_at": "2027-01-02T13:01:44.533491+03:00"
+  }
+]
