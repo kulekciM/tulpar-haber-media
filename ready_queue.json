@@ -58,5 +58,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270102_1010_dha_84076cdd_post4x5.png",
     "post_sha": "88aeeed96580dcb379fb1af1da750c864bbc15ec",
     "prepared_at": "2027-01-02T10:10:19.459890+03:00"
+  },
+  {
+    "uid": "cb6155edce0c96374455dfcd",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/gundem/bingolde-yuzeyi-donan-gayt-baraji-dronla-goruntulendi/4179177",
+    "title": "Bingöl'de Gayt Barajı yüzeyi dondu, dronla görüntülendi",
+    "summary": "Bingöl'ün Uzunsavat köyündeki Gayt Barajı'nın yüzeyi buzla kaplandı. Donmuş baraj görüntüleri dron kamerasıyla kaydedildi.",
+    "date": "02.01.2027",
+    "story_filename": "20270102_1010_aa_cb6155ed_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270102_1010_aa_cb6155ed_agency.png",
+    "story_sha": "67aebbe173be2654fc3af797a1009715e17fc616",
+    "post_filename": "20270102_1010_aa_cb6155ed_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270102_1010_aa_cb6155ed_post4x5.png",
+    "post_sha": "e5769eca6ebe75ec546efcc45ff2d2a304a3d9da",
+    "prepared_at": "2027-01-02T10:10:30.778465+03:00"
   }
 ]
