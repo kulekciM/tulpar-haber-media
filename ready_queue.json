@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "uid": "db18d8fe0b142fb8bcf56cd8",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/dunya/trump-abdnin-irana-esine-az-rastlanir-bir-fuze-hava-ve-iha-saldirisi-duzenledigini-bildirdi/4178607",
+    "title": "Trump: ABD, İran'a eşine az rastlanır füze, hava ve İHA saldırısı düzenledi",
+    "summary": "ABD Başkanı Donald Trump, ABD'nin İran'a karşı 'eşine az rastlanır' bir füze, hava ve insansız hava aracı (İHA) saldırısı düzenlediğini belirtti. Saldırı füze, hava ve İHA unsurlarıyla gerçekleşti.",
+    "date": "02.01.2027",
+    "story_filename": "20270102_0302_aa_db18d8fe_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270102_0302_aa_db18d8fe_agency.png",
+    "story_sha": "3451e9f52c5bf7fa000af0f25ee67f8211bf291f",
+    "post_filename": "20270102_0302_aa_db18d8fe_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270102_0302_aa_db18d8fe_post4x5.png",
+    "post_sha": "7a43a832bba21ff335719f67189b10c820eda0eb",
+    "prepared_at": "2027-01-02T03:02:10.124671+03:00"
+  }
+]
