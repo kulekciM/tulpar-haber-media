@@ -13,5 +13,20 @@
     "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270102_1201_aa_d687b463_post4x5.png",
     "post_sha": "c6763f2d301e2b8dfb03017266755f51bee12683",
     "prepared_at": "2027-01-02T12:01:39.588371+03:00"
+  },
+  {
+    "uid": "aa37c57fd63e2099a54ccfff",
+    "source": "AA",
+    "url": "https://www.aa.com.tr/tr/ekonomi/abdnin-onde-gelen-teknoloji-sirketlerinin-hisseleri-2026yi-karisik-gecirdi/4179372",
+    "title": "ABD'nin önde gelen teknoloji şirketlerinin hisseleri 2026'da karışık oldu",
+    "summary": "ABD'de en yüksek piyasa değerine sahip ilk 10 şirketten Nvidia, Alphabet, Microsoft ve Tesla'nın hisseleri 2026'da değer kaybetti. Apple, Amazon, SpaceX, Anthropic, Broadcom ve Meta'nın hisseleri yükseldi.",
+    "date": "02.01.2027",
+    "story_filename": "20270102_1203_aa_aa37c57f_agency.png",
+    "story_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270102_1203_aa_aa37c57f_agency.png",
+    "story_sha": "46dc671ffac53c7ebce1426bbc69b29c09a59a43",
+    "post_filename": "20270102_1203_aa_aa37c57f_post4x5.png",
+    "post_url": "https://raw.githubusercontent.com/kulekciM/tulpar-haber-media/main/20270102_1203_aa_aa37c57f_post4x5.png",
+    "post_sha": "a3a27a7d1d35548d07b8ae3a412f8f35099165c2",
+    "prepared_at": "2027-01-02T12:03:50.525422+03:00"
   }
 ]
